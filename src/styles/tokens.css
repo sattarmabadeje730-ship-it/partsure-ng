@@ -1,0 +1,13 @@
+:root {
+  --graphite: #0e1513;
+  --surface: #15211d;
+  --paper: #f6f1e7;
+  --lime: #ff6b35;
+  --steel: #9db0a8;
+  --amber: #ffc857;
+  --line: rgba(157, 176, 168, 0.28);
+  --sans: "Archivo", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+  --r: 6px;
+  --w: min(1180px, 92vw);
+}
